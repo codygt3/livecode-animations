@@ -4,6 +4,7 @@
   "features": {
     "ghcr.io/devcontainers/features/git:1": {}
   },
+  "postCreateCommand": "apt-get update && apt-get install -y ca-certificates",
   "forwardPorts": [3000],
   "customizations": {
     "vscode": {
@@ -11,11 +12,5 @@
         "ms-vscode.live-server"
       ]
     }
-  },
-  "portsAttributes": {
-    "3000": {
-      "label": "Live Preview"
-    }
-  },
-  "postAttachCommand": ". .devcontainer/welcome.sh"
+  }
 }
